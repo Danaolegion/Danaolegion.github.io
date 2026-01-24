@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Programmer Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="content">
+            <h1>Game Programmer & Technical Artist</h1>
+            <p>Specializing in Unreal Engine 5, C++, and Gameplay Systems.</p>
+            <a href="#projects" class="button">View My Code</a>
+        </div>
+    </header>
+
+    <section id="projects">
+        <h2>Key Engineering Projects</h2>
+
+        <div class="project-card">
+            <div class="text-side">
+                <h3>Photo Capture & Viewfinder System</h3>
+                <span class="tag">C++</span> <span class="tag">USceneCapture2D</span>
+                <p><strong>The Challenge:</strong> Creating a mechanic where players switch seamlessly between a third-person view and a first-person "camera" view that reveals hidden objects.</p>
+                <p><strong>The Solution:</strong> Implemented a C++ system using `USceneCaptureComponent2D` to render a secondary view target. Managed performance by toggling capture states only when the viewfinder is active.</p>
+                <a href="#" class="small-link">View Source on GitHub &rarr;</a>
+            </div>
+            <div class="image-side">
+                <div class="placeholder">Update with Image/GIF</div>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="text-side">
+                <h3>Dynamic Difficulty Adjustment (DDA)</h3>
+                <span class="tag">C++</span> <span class="tag">Algorithms</span>
+                <p><strong>The Challenge:</strong> Keeping players in the "flow state" by detecting when they are struggling or bored.</p>
+                <p><strong>The Solution:</strong> Created a manager class that monitors player health loss and retry counts. It automatically adjusts enemy aggression parameters and loot drop rates in real-time based on calculated stress metrics.</p>
+                <a href="#" class="small-link">View Source on GitHub &rarr;</a>
+            </div>
+            <div class="image-side">
+                <div class="placeholder">Update with Image/GIF</div>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="text-side">
+                <h3>Light Reflection Puzzle System</h3>
+                <span class="tag">Blueprints</span> <span class="tag">Vector Math</span>
+                <p><strong>The Challenge:</strong> Building an interactive puzzle where players aim light rays at mirrors to unlock doors.</p>
+                <p><strong>The Solution:</strong> Used vector math to calculate reflection angles. Implemented an Interface system so the "Light Source" can interact with any actor (Mirrors, Receivers) without hard dependencies.</p>
+                <a href="#" class="small-link">View Video Demo &rarr;</a>
+            </div>
+            <div class="image-side">
+                <div class="placeholder">Update with Image/GIF</div>
+            </div>
+        </div>
+
+    </section>
+
+    <footer id="contact">
+        <h2>Contact Me</h2>
+        <p>I am currently available for Gameplay Programming roles.</p>
+        <a href="mailto:your-email@example.com" class="button">Email Me</a>
+    </footer>
+
+</body>
+</html>
