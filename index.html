@@ -3,19 +3,29 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Game Programmer Portfolio</title>
+    <title>Virendra Danao | Game Programmer</title>
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body>
 
+    <nav class="top-nav">
+        <div class="nav-content">
+            <div class="logo">Virendra Danao</div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Projects</a></li>
+                <li><a href="about.html">About & Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
     <header>
         <div class="content">
-            <h1>Game Programmer </h1>
+            <h1>Game Programmer</h1>
             <p>Unreal Engine 5 | C++ | Optimization | Gameplay Systems</p>
             <div class="header-buttons">
                 <a href="#projects" class="button">View Projects</a>
-                <a href="https://github.com/Danaolegion" target="_blank" class="button outline">GitHub Profile</a>
+                <a href="about.html" class="button outline">About Me</a>
             </div>
         </div>
     </header>
@@ -28,19 +38,19 @@
                 <div class="badge">FEATURED C++ ARCHITECTURE</div>
                 <h3>BlockTrial Framework</h3>
                 <div class="tags">
-                    <span class="tag">C++</span>
+                    <span class="tag">C++ & Blueprint Hybrid</span>
+                    <span class="tag">Slate/UMG C++</span>
                     <span class="tag">Design Patterns</span>
-                    <span class="tag">State Machines</span>
                 </div>
-                <p><strong>The Goal:</strong> To build a scalable, modular gameplay system that avoids "spaghetti code" by strictly adhering to Object-Oriented principles.</p>
+                <p><strong>The Goal:</strong> To build a robust backend that empowers designers. I focused on a "Hybrid Architecture" where core logic and UI drive are written in C++, but exposed cleanly to Blueprints.</p>
                 <p><strong>Key Technical Implementations:</strong></p>
                 <ul class="tech-list">
-                    <li><strong>Singleton Pattern:</strong> implemented for the Game Manager to handle global state persistence efficiently.</li>
-                    <li><strong>Finite State Machine (FSM):</strong> Created a custom C++ State Machine to handle complex character transitions without boolean clutter.</li>
-                    <li><strong>Event-Driven Logic:</strong> Decoupled systems using <strong>Delegates</strong> and <strong>Function Pointers</strong>, allowing disparate actors to communicate without hard references.</li>
-                    <li><strong>Inheritance & Interfaces:</strong> Utilized Base Classes for shared functionality and Interfaces for interaction systems.</li>
+                    <li><strong>Designer-First Workflow:</strong> Created C++ base classes for UI and Gameplay that handle the heavy logic, allowing designers to create Blueprint children to tweak visuals and parameters without touching code.</li>
+                    <li><strong>C++ UI System:</strong> Implemented the HUD and Menu logic directly in C++ (handling bindings and state updates) to ensure performance, exposing only necessary events to the UMG Designer.</li>
+                    <li><strong>Architecture:</strong> Utilized Singleton Patterns for game state and Delegates for event-driven communication between the C++ backend and Blueprint frontend.</li>
                 </ul>
                 <a href="https://github.com/Danaolegion/BlockTrial" class="small-link" target="_blank">View Repository <i class="fab fa-github"></i></a>
+                <a href="https://www.youtube.com/watch?v=eA3nWuyFDBc" class="small-link" target="_blank">Watch Architecture Demo <i class="fab fa-youtube"></i></a>
             </div>
             <div class="image-side">
                 <img src="blocktrial.jpg" alt="BlockTrial C++ Project" style="width:100%; height:100%; object-fit: cover;">
@@ -55,14 +65,14 @@
                 <div class="tags">
                     <span class="tag">Shipped (Itch.io)</span>
                     <span class="tag">Blueprint Interfaces</span>
-                    <span class="tag">Teamwork (Diversion)</span>
+                    <span class="tag">Teamwork</span>
                 </div>
                 <p><strong>Overview:</strong> A puzzle-platformer developed for the GMTK Game Jam 2025. "Every room has one goal: escape. And one thing in common: that button."</p>
                 <p><strong>My Contribution:</strong></p>
                 <ul class="tech-list">
-                    <li>Engineered the "Looping Room" logic using optimized <strong>Level Streaming</strong> and Tag-based actor spawning.</li>
-                    <li>Implemented <strong>Blueprint Interfaces</strong> for the button system, allowing a single interaction to trigger completely different mechanics (lasers, gravity flips, spawners) in each loop.</li>
-                    <li>Managed Source Control for the 3-person team using <strong>Diversion</strong>.</li>
+                    <li>Engineered the "Looping Room" logic using optimized <strong>Level Streaming</strong>.</li>
+                    <li>Implemented <strong>Blueprint Interfaces</strong> for the button system, allowing a single interaction to trigger different mechanics (lasers, gravity flips) in each loop.</li>
+                    <li>Managed Source Control using <strong>Diversion</strong>.</li>
                 </ul>
                 <div class="link-group">
                     <a href="https://tanmaytwelve.itch.io/that-button-again" class="small-link" target="_blank">Play on Itch.io <i class="fas fa-gamepad"></i></a>
@@ -84,8 +94,7 @@
                     <span class="tag">Memory Optimization</span>
                     <span class="tag">ProcGen</span>
                 </div>
-                <p><strong>The Challenge:</strong> Creating an infinite level without causing memory leaks or frame drops over time.</p>
-                <p><strong>The Solution:</strong> Built a custom <strong>Level Generator in C++</strong> that manages Object Lifecycle. As the player progresses, previous tile segments are deactivated and recycled, ensuring the game maintains a stable memory footprint regardless of session length.</p>
+                <p><strong>The Solution:</strong> Built a custom <strong>Level Generator in C++</strong> that manages Object Lifecycle. As the player progresses, previous tile segments are deactivated and recycled, ensuring the game maintains a stable memory footprint.</p>
                 <a href="https://github.com/Danaolegion/EndlessRunner" class="small-link" target="_blank">View Source <i class="fab fa-github"></i></a>
                 <a href="https://www.youtube.com/watch?v=lyUIq0voTZI" class="small-link" target="_blank">Watch Demo <i class="fab fa-youtube"></i></a>
             </div>
@@ -98,11 +107,10 @@
             <div class="text-side">
                 <h3>TPS Character System</h3>
                 <div class="tags">
-                    <span class="tag">Technical Design</span>
+                    <span class="tag">Technical Animation</span>
                     <span class="tag">Data Assets</span>
                 </div>
-                <p><strong>Overview:</strong> A smooth third-person character controller focusing on animation fluidity and data-driven design.</p>
-                <p><strong>Key Tech:</strong> Utilized <strong>Data Assets</strong> to store character parameters (speed curves, jump heights) separately from logic, allowing designers to tweak gameplay feel without modifying Blueprint logic.</p>
+                <p><strong>Key Tech:</strong> Utilized <strong>Data Assets</strong> to store character parameters separately from logic, allowing designers to tweak gameplay feel without modifying Blueprint logic.</p>
                 <a href="https://www.youtube.com/watch?v=IaAXnvszNGQ" class="small-link" target="_blank">Watch Logic Breakdown <i class="fab fa-youtube"></i></a>
             </div>
             <div class="image-side">
@@ -128,13 +136,6 @@
     </section>
 
     <footer id="contact">
-        <h2>Let's Build Something.</h2>
-        <p>I am available for Gameplay Programmer </p>
-        <div class="socials">
-            <a href="mailto:YOUR_EMAIL@HERE.com"><i class="fas fa-envelope"></i> Email Me</a>
-            <a href="https://github.com/Danaolegion"><i class="fab fa-github"></i> GitHub</a>
-            <a href="https://tanmaytwelve.itch.io/that-button-again"><i class="fas fa-gamepad"></i> Itch.io</a>
-        </div>
         <p class="copyright">&copy; 2026 Virendra Danao. Built with C++ knowledge.</p>
     </footer>
 
