@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Virendra Danao | Game Programmer</title>
+    <title>Home | Virendra Danao</title>
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
@@ -11,10 +11,18 @@
 
     <nav class="top-nav">
         <div class="nav-content">
-            <div class="logo">Virendra Danao</div>
+            <a href="index.html" class="logo">Virendra Danao</a>
+            
+            <div class="hamburger">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
+
             <ul class="nav-links">
-                <li><a href="index.html" class="active">Projects</a></li>
-                <li><a href="about.html">About & Contact</a></li>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
             </ul>
         </div>
     </nav>
@@ -23,121 +31,56 @@
         <div class="content">
             <h1>Game Programmer</h1>
             <p>Unreal Engine 5 | C++ | Optimization | Gameplay Systems</p>
-            <div class="header-buttons">
-                <a href="#projects" class="button">View Projects</a>
-                <a href="about.html" class="button outline">About Me</a>
-            </div>
         </div>
     </header>
 
-    <section id="projects">
-        <h2>Engineering & Architecture</h2>
-
-        <div class="project-card featured-card">
-            <div class="text-side">
-                <div class="badge">FEATURED C++ ARCHITECTURE</div>
-                <h3>BlockTrial Framework</h3>
-                <div class="tags">
-                    <span class="tag">C++ & Blueprint Hybrid</span>
-                    <span class="tag">Slate/UMG C++</span>
-                    <span class="tag">Design Patterns</span>
-                </div>
-                <p><strong>The Goal:</strong> To build a robust backend that empowers designers. I focused on a "Hybrid Architecture" where core logic and UI drive are written in C++, but exposed cleanly to Blueprints.</p>
-                <p><strong>Key Technical Implementations:</strong></p>
-                <ul class="tech-list">
-                    <li><strong>Designer-First Workflow:</strong> Created C++ base classes for UI and Gameplay that handle the heavy logic, allowing designers to create Blueprint children to tweak visuals and parameters without touching code.</li>
-                    <li><strong>C++ UI System:</strong> Implemented the HUD and Menu logic directly in C++ (handling bindings and state updates) to ensure performance, exposing only necessary events to the UMG Designer.</li>
-                    <li><strong>Architecture:</strong> Utilized Singleton Patterns for game state and Delegates for event-driven communication between the C++ backend and Blueprint frontend.</li>
-                </ul>
-                <a href="https://github.com/Danaolegion/BlockTrial" class="small-link" target="_blank">View Repository <i class="fab fa-github"></i></a>
-                <a href="https://www.youtube.com/watch?v=eA3nWuyFDBc" class="small-link" target="_blank">Watch Architecture Demo <i class="fab fa-youtube"></i></a>
+    <div class="about-container">
+        
+        <div class="profile-section">
+            <div class="profile-img-container">
+                <img src="profile.jpg" alt="Virendra Danao" class="profile-pic">
             </div>
-            <div class="image-side">
-                <img src="blocktrial.png" alt="BlockTrial C++ Project" style="width:100%; height:100%; object-fit: cover;">
+            <h1>Virendra Danao</h1>
+            <p class="subtitle">Gameplay Programmer | Unreal Engine 5</p>
+        </div>
+
+        <div class="bio-section">
+            <h2>About Me</h2>
+            <p>
+                I am a Gameplay Programmer passionate about building immersive systems in **Unreal Engine 5** and **C++**. Currently pursuing a **B.Sc. Honors in Computer Science and Game Development**, I combine strong academic foundations in DSA and Problem Solving with practical, hands-on development experience.
+            </p>
+            <p>
+                Previously, I worked as an **Unreal Technical Artist Intern at Gameshastra**, where I contributed to complex gameplay systems, including advanced camera mechanics, wall-climbing, and parkour movement design. This experience honed my ability to bridge the gap between technical implementation and creative design.
+            </p>
+            <p>
+                My goal is to create systems that are not only performant and scalable but also intuitive for designers to use.
+            </p>
+        </div>
+
+        <div class="bio-section skills-section">
+            <h2>Technical Skills</h2>
+            <div class="skill-category">
+                <h3>Languages & Core</h3>
+                <div class="skill-tags">
+                    <span class="skill-tag">C++ (Strong)</span>
+                    <span class="skill-tag">C#</span>
+                    <span class="skill-tag">Java</span>
+                    <span class="skill-tag">DSA</span>
+                </div>
+            </div>
+            <div class="skill-category">
+                <h3>Engines & Tools</h3>
+                <div class="skill-tags">
+                    <span class="skill-tag">Unreal Engine 5</span>
+                    <span class="skill-tag">Unity</span>
+                    <span class="skill-tag">Git / GitHub</span>
+                    <span class="skill-tag">Diversion</span>
+                </div>
             </div>
         </div>
 
-        <h2>Shipped Titles & Jams</h2>
+    </div>
 
-        <div class="project-card">
-            <div class="text-side">
-                <h3>That Button Again</h3>
-                <div class="tags">
-                    <span class="tag">Shipped (Itch.io)</span>
-                    <span class="tag">Blueprint Interfaces</span>
-                    <span class="tag">Teamwork</span>
-                </div>
-                <p><strong>Overview:</strong> A puzzle-platformer developed for the GMTK Game Jam 2025. "Every room has one goal: escape. And one thing in common: that button."</p>
-                <p><strong>My Contribution:</strong></p>
-                <ul class="tech-list">
-                    <li>Engineered the "Looping Room" logic using optimized <strong>Level Streaming</strong>.</li>
-                    <li>Implemented <strong>Blueprint Interfaces</strong> for the button system, allowing a single interaction to trigger different mechanics (lasers, gravity flips) in each loop.</li>
-                    <li>Managed Source Control using <strong>Diversion</strong>.</li>
-                </ul>
-                <div class="link-group">
-                    <a href="https://tanmaytwelve.itch.io/that-button-again" class="small-link" target="_blank">Play on Itch.io <i class="fas fa-gamepad"></i></a>
-                    <a href="https://www.youtube.com/watch?v=t_i-dRZQtpI" class="small-link" target="_blank">Watch Gameplay <i class="fab fa-youtube"></i></a>
-                </div>
-            </div>
-            <div class="image-side">
-                <img src="button-game.png" alt="That Button Again Game" style="width:100%; height:100%; object-fit: cover;">
-            </div>
-        </div>
-
-        <h2>Optimization & Mechanics</h2>
-
-        <div class="project-card">
-            <div class="text-side">
-                <h3>Runner End (Endless Runner)</h3>
-                <div class="tags">
-                    <span class="tag">C++</span>
-                    <span class="tag">Memory Optimization</span>
-                    <span class="tag">ProcGen</span>
-                </div>
-                <p><strong>The Solution:</strong> Built a custom <strong>Level Generator in C++</strong> that manages Object Lifecycle. As the player progresses, previous tile segments are deactivated and recycled, ensuring the game maintains a stable memory footprint.</p>
-                <a href="https://github.com/Danaolegion/EndlessRunner" class="small-link" target="_blank">View Source <i class="fab fa-github"></i></a>
-                <a href="https://www.youtube.com/watch?v=lyUIq0voTZI" class="small-link" target="_blank">Watch Demo <i class="fab fa-youtube"></i></a>
-            </div>
-            <div class="image-side">
-                <img src="runnerend.png" alt="Runner End Project" style="width:100%; height:100%; object-fit: cover;">
-            </div>
-        </div>
-
-        <div class="project-card">
-            <div class="text-side">
-                <h3>TPS Character System</h3>
-                <div class="tags">
-                    <span class="tag">Technical Animation</span>
-                    <span class="tag">Data Assets</span>
-                </div>
-                <p><strong>Key Tech:</strong> Utilized <strong>Data Assets</strong> to store character parameters separately from logic, allowing designers to tweak gameplay feel without modifying Blueprint logic.</p>
-                <a href="https://www.youtube.com/watch?v=IaAXnvszNGQ" class="small-link" target="_blank">Watch Logic Breakdown <i class="fab fa-youtube"></i></a>
-            </div>
-            <div class="image-side">
-                <img src="tps-char.png" alt="TPS Character" style="width:100%; height:100%; object-fit: cover;">
-            </div>
-        </div>
-
-        <div class="project-card">
-            <div class="text-side">
-                <h3>LittleBigDrop</h3>
-                <div class="tags">
-                    <span class="tag">Pure C++</span>
-                    <span class="tag">Physics</span>
-                </div>
-                <p>A standalone mechanics demonstration written entirely in C++ to handle physics interactions and player movement, showcasing raw API knowledge without reliance on Blueprint nodes.</p>
-                <a href="https://github.com/Danaolegion/LittleBigDrop" class="small-link" target="_blank">View Repository <i class="fab fa-github"></i></a>
-            </div>
-            <div class="image-side">
-                <img src="littlebigdrop.jpg" alt="LittleBigDrop" style="width:100%; height:100%; object-fit: cover;">
-            </div>
-        </div>
-
-    </section>
-
-    <footer id="contact">
-        <p class="copyright">&copy; 2026 Virendra Danao. Built with C++ knowledge.</p>
-    </footer>
-
+    <script src="script.js"></script>
 </body>
 </html>
