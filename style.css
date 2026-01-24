@@ -1,0 +1,71 @@
+
+body {
+    background-color: #121212; /* Dark background */
+    color: #e0e0e0; /* Light text */
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header Styling */
+header {
+    background: #1e1e1e;
+    height: 60vh; /* Takes up 60% of the screen height */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border-bottom: 3px solid #0078d7; /* Unreal Engine Blue accent */
+}
+
+h1 { font-size: 3rem; margin-bottom: 10px; }
+h2 { border-bottom: 1px solid #333; padding-bottom: 10px; margin-bottom: 30px; }
+.content { max-width: 800px; padding: 20px; }
+
+/* Buttons */
+.button {
+    background-color: #0078d7;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    display: inline-block;
+    margin-top: 20px;
+}
+.button:hover { background-color: #005a9e; }
+
+/* Project Cards */
+#projects { max-width: 1000px; margin: 50px auto; padding: 20px; }
+
+.project-card {
+    background-color: #1e1e1e;
+    border: 1px solid #333;
+    margin-bottom: 40px;
+    display: flex; /* Side by side layout */
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.text-side { flex: 1; padding: 30px; }
+.image-side { flex: 1; background-color: #000; display: flex; align-items: center; justify-content: center; min-height: 300px; }
+
+.tag {
+    background-color: #333;
+    color: #0078d7;
+    padding: 4px 8px;
+    font-size: 0.85rem;
+    border-radius: 4px;
+    margin-right: 5px;
+    font-weight: bold;
+}
+
+.small-link { color: #0078d7; text-decoration: none; display: block; margin-top: 15px; font-weight: bold; }
+
+.placeholder { color: #555; font-style: italic; }
+
+/* Mobile Support */
+@media (max-width: 768px) {
+    .project-card { flex-direction: column; } /* Stack vertically on phones */
+    h1 { font-size: 2rem; }
+}
