@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Virendra Danao</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="top-nav">
+        <div class="nav-content">
+            <a href="index.html" class="logo">Virendra Danao</a>
+            <div class="hamburger">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="projects.html" class="active">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="projects">
+        <h2>Engineering & Architecture</h2>
+
+        <div class="project-card featured-card">
+            <div class="text-side">
+                <div class="badge">FEATURED C++ ARCHITECTURE</div>
+                <h3>BlockTrial Framework</h3>
+                <div class="tags">
+                    <span class="tag">C++ & Blueprint Hybrid</span>
+                    <span class="tag">Design Patterns</span>
+                </div>
+                <p><strong>The Goal:</strong> To build a robust backend that empowers designers. I focused on a "Hybrid Architecture" where core logic is written in C++ but exposed cleanly to Blueprints.</p>
+                <ul class="tech-list">
+                    <li><strong>Designer-First Workflow:</strong> Created C++ base classes for UI and Gameplay that handle heavy logic, allowing designers to tweak visuals without touching code.</li>
+                    <li><strong>Architecture:</strong> Utilized Singleton Patterns for game state and Delegates for event-driven communication.</li>
+                </ul>
+                <a href="https://github.com/Danaolegion/BlockTrial" class="small-link" target="_blank">View Repository <i class="fab fa-github"></i></a>
+                <a href="https://www.youtube.com/watch?v=eA3nWuyFDBc" class="small-link" target="_blank">Watch Architecture Demo <i class="fab fa-youtube"></i></a>
+            </div>
+            <div class="image-side">
+                <img src="blocktrial.jpg" alt="BlockTrial Project">
+            </div>
+        </div>
+
+        <h2>Shipped Titles</h2>
+
+        <div class="project-card">
+            <div class="text-side">
+                <h3>That Button Again</h3>
+                <div class="tags">
+                    <span class="tag">Shipped (Itch.io)</span>
+                    <span class="tag">Blueprint Interfaces</span>
+                </div>
+                <p><strong>Overview:</strong> A puzzle-platformer developed for the GMTK Game Jam 2025.</p>
+                <ul class="tech-list">
+                    <li>Engineered the "Looping Room" logic using optimized Level Streaming.</li>
+                    <li>Implemented Blueprint Interfaces for the button system.</li>
+                </ul>
+                <div class="link-group">
+                    <a href="https://tanmaytwelve.itch.io/that-button-again" class="small-link" target="_blank">Play on Itch.io <i class="fas fa-gamepad"></i></a>
+                    <a href="https://www.youtube.com/watch?v=t_i-dRZQtpI" class="small-link" target="_blank">Watch Gameplay <i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="image-side">
+                <img src="button-game.jpg" alt="That Button Again">
+            </div>
+        </div>
+
+        <h2>Optimization & Mechanics</h2>
+
+        <div class="project-card">
+            <div class="text-side">
+                <h3>Runner End (Endless Runner)</h3>
+                <div class="tags">
+                    <span class="tag">C++</span>
+                    <span class="tag">Object Lifecycle</span>
+                </div>
+                <p><strong>The Solution:</strong> Built a custom Level Generator in C++ that manages Object Lifecycle. As the player progresses, previous tile segments are deactivated and recycled, ensuring stable memory usage.</p>
+                <a href="https://github.com/Danaolegion/EndlessRunner" class="small-link" target="_blank">View Source <i class="fab fa-github"></i></a>
+                <a href="https://www.youtube.com/watch?v=lyUIq0voTZI" class="small-link" target="_blank">Watch Demo <i class="fab fa-youtube"></i></a>
+            </div>
+            <div class="image-side">
+                <img src="runner.jpg" alt="Runner End">
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="text-side">
+                <h3>TPS Character System</h3>
+                <div class="tags">
+                    <span class="tag">Technical Animation</span>
+                    <span class="tag">Data Assets</span>
+                </div>
+                <p><strong>Key Tech:</strong> Utilized Data Assets to store character parameters separately from logic, allowing designers to tweak gameplay feel without modifying Blueprint logic.</p>
+                <a href="https://www.youtube.com/watch?v=IaAXnvszNGQ" class="small-link" target="_blank">Watch Logic Breakdown <i class="fab fa-youtube"></i></a>
+            </div>
+            <div class="image-side">
+                <img src="tps-char.jpg" alt="TPS Character">
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="text-side">
+                <h3>LittleBigDrop</h3>
+                <div class="tags">
+                    <span class="tag">Pure C++</span>
+                    <span class="tag">Physics</span>
+                </div>
+                <p>A standalone mechanics demonstration written entirely in C++ to handle physics interactions and player movement.</p>
+                <a href="https://github.com/Danaolegion/LittleBigDrop" class="small-link" target="_blank">View Repository <i class="fab fa-github"></i></a>
+            </div>
+            <div class="image-side">
+                <img src="littlebigdrop.jpg" alt="LittleBigDrop">
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
