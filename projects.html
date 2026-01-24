@@ -34,11 +34,14 @@
                 <h3>BlockTrial Framework</h3>
                 <div class="tags">
                     <span class="tag">C++ & Blueprint Hybrid</span>
+                    <span class="tag">Slate/UMG C++</span>
                     <span class="tag">Design Patterns</span>
                 </div>
                 <p><strong>The Goal:</strong> To build a robust backend that empowers designers. I focused on a "Hybrid Architecture" where core logic is written in C++ but exposed cleanly to Blueprints.</p>
+                <p><strong>Key Technical Implementations:</strong></p>
                 <ul class="tech-list">
                     <li><strong>Designer-First Workflow:</strong> Created C++ base classes for UI and Gameplay that handle heavy logic, allowing designers to tweak visuals without touching code.</li>
+                    <li><strong>C++ UI System:</strong> Implemented the HUD and Menu logic directly in C++ (handling bindings and state updates) to ensure performance, exposing only necessary events to the UMG Designer.</li>
                     <li><strong>Architecture:</strong> Utilized Singleton Patterns for game state and Delegates for event-driven communication.</li>
                 </ul>
                 <a href="https://github.com/Danaolegion/BlockTrial" class="small-link" target="_blank">View Repository <i class="fab fa-github"></i></a>
@@ -57,11 +60,14 @@
                 <div class="tags">
                     <span class="tag">Shipped (Itch.io)</span>
                     <span class="tag">Blueprint Interfaces</span>
+                    <span class="tag">Teamwork</span>
                 </div>
-                <p><strong>Overview:</strong> A puzzle-platformer developed for the GMTK Game Jam 2025.</p>
+                </div>
+                <p><strong>Overview:</strong> A puzzle-platformer developed for the GMTK Game Jam 2025."Every room has one goal: escape. And one thing in common: that button."</p>
                 <ul class="tech-list">
                     <li>Engineered the "Looping Room" logic using optimized Level Streaming.</li>
-                    <li>Implemented Blueprint Interfaces for the button system.</li>
+                    <li>Implemented <strong>Blueprint Interfaces</strong> for the button system, allowing a single interaction to trigger different mechanics (lasers, gravity flips) in each loop.</li>
+                    <li>Managed Source Control using <strong>Diversion</strong>.</li>
                 </ul>
                 <div class="link-group">
                     <a href="https://tanmaytwelve.itch.io/that-button-again" class="small-link" target="_blank">Play on Itch.io <i class="fas fa-gamepad"></i></a>
@@ -81,6 +87,7 @@
                 <div class="tags">
                     <span class="tag">C++</span>
                     <span class="tag">Object Lifecycle</span>
+                    <span class="tag">Memory Optimization</span>
                 </div>
                 <p><strong>The Solution:</strong> Built a custom Level Generator in C++ that manages Object Lifecycle. As the player progresses, previous tile segments are deactivated and recycled, ensuring stable memory usage.</p>
                 <a href="https://github.com/Danaolegion/EndlessRunner" class="small-link" target="_blank">View Source <i class="fab fa-github"></i></a>
