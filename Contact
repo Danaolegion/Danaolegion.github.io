@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Virendra Danao</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="top-nav">
+        <div class="nav-content">
+            <a href="index.html" class="logo">Virendra Danao</a>
+            <div class="hamburger">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="mini-header">
+        <div class="content">
+            <h1>Let's Connect</h1>
+            <p>Ready to build the next great game together.</p>
+        </div>
+    </header>
+
+    <div class="about-container">
+        
+        <div class="resume-section-centered">
+            <p style="margin-bottom: 20px; color: #aaa;">Looking for my CV?</p>
+            <a href="Resume.pdf" download class="button resume-btn big-btn">
+                <i class="fas fa-file-download"></i> Download Resume
+            </a>
+        </div>
+
+        <div class="contact-grid">
+            <a href="mailto:virendradanav@gmail.com" class="contact-card">
+                <i class="fas fa-envelope"></i>
+                <span>virendradanav@gmail.com</span>
+            </a>
+
+            <a href="https://www.linkedin.com/in/virendra-danao-90391223b" target="_blank" class="contact-card">
+                <i class="fab fa-linkedin"></i>
+                <span>LinkedIn Profile</span>
+            </a>
+
+            <a href="https://github.com/Danaolegion" target="_blank" class="contact-card">
+                <i class="fab fa-github"></i>
+                <span>GitHub (Danaolegion)</span>
+            </a>
+
+            <a href="https://danaolegion.itch.io/" target="_blank" class="contact-card">
+                <i class="fab fa-itch-io"></i>
+                <span>Itch.io Games</span>
+            </a>
+
+            <a href="https://www.youtube.com/@virendradanao6095" target="_blank" class="contact-card">
+                <i class="fab fa-youtube"></i>
+                <span>YouTube Channel</span>
+            </a>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
