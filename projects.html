@@ -26,9 +26,37 @@
     </nav>
 
     <section id="projects">
-        <h2>Engineering & Architecture</h2>
+        
+        <h2>Professional Experience</h2>
 
         <div class="project-card featured-card">
+            <div class="text-side">
+                <div class="badge" style="background-color: #ff4757;">INTERNSHIP</div>
+                <h3>Ruins Last Stand (GameShastra)</h3>
+                <div class="tags">
+                    <span class="tag">Technical Art</span>
+                    <span class="tag">Traversal Mechanics</span>
+                    <span class="tag">UE5 Environment</span>
+                </div>
+                <p><strong>Overview:</strong> Showcase of environment traversal, camera integration, and technical art mechanics developed during my time as an Unreal Technical Artist Intern.</p>
+                <ul class="tech-list">
+                    <li><strong>Locomotion Blending:</strong> Integrated seamless state transitions for character movement within a high-fidelity environment.</li>
+                    <li><strong>Camera Systems:</strong> Implemented dynamic camera logic to prevent clipping and maintain player focus during complex traversal.</li>
+                </ul>
+            </div>
+            <div class="image-side">
+                <iframe width="100%" height="100%" style="min-height: 300px; border: none;" 
+                    src="https://www.youtube.com/embed/W9PcW3ZjbwE" 
+                    title="Ruins Last Stand Gameplay" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                    allowfullscreen>
+                </iframe>
+            </div>
+        </div>
+
+        <h2>Engineering & Architecture</h2>
+
+        <div class="project-card">
             <div class="text-side">
                 <div class="badge">FEATURED C++ ARCHITECTURE</div>
                 <h3>BlockTrial Framework</h3>
@@ -38,13 +66,12 @@
                     <span class="tag">Design Patterns</span>
                 </div>
                 <p><strong>The Goal:</strong> To build a robust backend that empowers designers. I focused on a "Hybrid Architecture" where core logic is written in C++ but exposed cleanly to Blueprints.</p>
-                <p><strong>Key Technical Implementations:</strong></p>
                 <ul class="tech-list">
                     <li><strong>Designer-First Workflow:</strong> Created C++ base classes for UI and Gameplay that handle heavy logic, allowing designers to tweak visuals without touching code.</li>
-                    <li><strong>C++ UI System:</strong> Implemented the HUD and Menu logic directly in C++ (handling bindings and state updates) to ensure performance, exposing only necessary events to the UMG Designer.</li>
+                    <li><strong>C++ UI System:</strong> Implemented the HUD and Menu logic directly in C++ to ensure performance, exposing only necessary events to the UMG Designer.</li>
                     <li><strong>Architecture:</strong> Utilized Singleton Patterns for game state and Delegates for event-driven communication.</li>
                 </ul>
-                <a href="https://github.com/Danaolegion/BlocksTrial.git" class="small-link" target="_blank">View Repository <i class="fab fa-github"></i></a>
+                <a href="https://github.com/Danaolegion/BlockTrial" class="small-link" target="_blank">View Repository <i class="fab fa-github"></i></a>
                 <a href="https://www.youtube.com/watch?v=eA3nWuyFDBc" class="small-link" target="_blank">Watch Architecture Demo <i class="fab fa-youtube"></i></a>
             </div>
             <div class="image-side">
@@ -52,31 +79,39 @@
             </div>
         </div>
 
-        <h2>Shipped Titles</h2>
+        <h2>Core Gameplay Engineering</h2>
 
-        <div class="project-card">
+        <div class="project-card" id="locomotion-card">
             <div class="text-side">
-                <h3>That Button Again</h3>
-               <div class="tags">
-                    <span class="tag">Shipped (Itch.io)</span>
-                    <span class="tag">Blueprint Interfaces</span>
+                <h3>Parkour & Advanced Locomotion</h3>
+                <div class="tags">
+                    <span class="tag">State Machines</span>
+                    <span class="tag">Animation Blueprints</span>
                 </div>
-                <p><strong>Overview:</strong> A puzzle-platformer developed for the GMTK Game Jam 2025.</p>
-                <ul class="tech-list">
-                    <li>Engineered the "Looping Room" logic using optimized Level Streaming.</li>
-                    <li>Implemented Blueprint Interfaces for the button system.</li>
-                </ul>
-                <div class="link-group">
-                    <a href="https://tanmaytwelve.itch.io/that-button-again" class="small-link" target="_blank">Play on Itch.io <i class="fas fa-gamepad"></i></a>
-                    <a href="https://www.youtube.com/watch?v=t_i-dRZQtpI" class="small-link" target="_blank">Watch Gameplay <i class="fab fa-youtube"></i></a>
-                </div>
+                <p><strong>Focus:</strong> Engineering smooth, responsive player movement, jumping, rolling, and transition states without relying on pre-built plugins.</p>
             </div>
             <div class="image-side">
-                <img src="button-game.png" alt="That Button Again">
+                <div style="width: 100%; height: 100%; min-height: 300px; background: #222; display: flex; align-items: center; justify-content: center; color: #666;">
+                    [Locomotion Video Coming Soon]
+                </div>
             </div>
         </div>
 
-        <h2>Optimization & Mechanics</h2>
+        <div class="project-card" id="camera-card">
+            <div class="text-side">
+                <h3>Interactive UI & Camera Mechanics</h3>
+                <div class="tags">
+                    <span class="tag">Interactive UI</span>
+                    <span class="tag">Scene Capture</span>
+                </div>
+                <p><strong>Focus:</strong> A highly technical Photo Mode Camera system featuring real-time UI sliders (zoom, brightness, aperture) and wall-climbing logic.</p>
+            </div>
+            <div class="image-side">
+                <div style="width: 100%; height: 100%; min-height: 300px; background: #222; display: flex; align-items: center; justify-content: center; color: #666;">
+                    [Camera & UI Video Coming Soon]
+                </div>
+            </div>
+        </div>
 
         <div class="project-card">
             <div class="text-side">
@@ -95,22 +130,33 @@
             </div>
         </div>
 
+        <h2>Shipped Titles</h2>
+
         <div class="project-card">
             <div class="text-side">
-                <h3>TPS Character System</h3>
+                <h3>That Button Again</h3>
                 <div class="tags">
-                    <span class="tag">Technical Animation</span>
-                    <span class="tag">Data Assets</span>
+                    <span class="tag">Shipped (Itch.io)</span>
+                    <span class="tag">Blueprint Interfaces</span>
+                    <span class="tag">Teamwork</span>
                 </div>
-                <p><strong>Key Tech:</strong> Utilized Data Assets to store character parameters separately from logic, allowing designers to tweak gameplay feel without modifying Blueprint logic.</p>
-                <a href="https://www.youtube.com/watch?v=IaAXnvszNGQ" class="small-link" target="_blank">Watch Logic Breakdown <i class="fab fa-youtube"></i></a>
+                <p><strong>Overview:</strong> A puzzle-platformer developed for the GMTK Game Jam 2025. "Every room has one goal: escape. And one thing in common: that button."</p>
+                <ul class="tech-list">
+                    <li>Engineered the "Looping Room" logic using optimized Level Streaming.</li>
+                    <li>Implemented <strong>Blueprint Interfaces</strong> for the button system, allowing a single interaction to trigger different mechanics (lasers, gravity flips) in each loop.</li>
+                    <li>Managed Source Control using <strong>Diversion</strong>.</li>
+                </ul>
+                <div class="link-group">
+                    <a href="https://tanmaytwelve.itch.io/that-button-again" class="small-link" target="_blank">Play on Itch.io <i class="fas fa-gamepad"></i></a>
+                    <a href="https://www.youtube.com/watch?v=t_i-dRZQtpI" class="small-link" target="_blank">Watch Gameplay <i class="fab fa-youtube"></i></a>
+                </div>
             </div>
             <div class="image-side">
-                <img src="tps-char.png" alt="TPS Character">
+                <img src="button-game.png" alt="That Button Again">
             </div>
         </div>
 
-        </section>
+    </section>
 
     <script src="script.js"></script>
 </body>
