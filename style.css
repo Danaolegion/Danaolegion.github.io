@@ -1,5 +1,6 @@
 /* --- GLOBAL RESET --- */
 * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+html { scroll-behavior: smooth; }
 body { background-color: #121212; color: #e0e0e0; line-height: 1.6; }
 
 /* --- NAVIGATION --- */
@@ -32,6 +33,9 @@ body { background-color: #121212; color: #e0e0e0; line-height: 1.6; }
 /* Hamburger Menu (Hidden on Desktop) */
 .hamburger { display: none; cursor: pointer; }
 .bar { display: block; width: 25px; height: 3px; margin: 5px auto; transition: all 0.3s ease-in-out; background-color: white; }
+
+/* Combined Mobile Sections (Hidden on Desktop) */
+.mobile-only-section { display: none; }
 
 /* --- HEADER / HERO --- */
 header {
@@ -110,7 +114,14 @@ h1 { font-size: 2.5rem; margin-bottom: 10px; }
 
     .nav-links.active { left: 0; }
     .nav-links li { margin: 20px 0; }
+
+    /* Single-page layout for mobile */
+    .mobile-only-section { display: block; }
+    #home-section, #projects-section, #contact-section { scroll-margin-top: 65px; }
+    .mobile-only-section #projects h2 { margin: 30px 0 15px; }
+    .mobile-only-section #projects h2:first-child { margin-top: 0; }
     
     .project-card { flex-direction: column; }
     .image-side { min-height: 200px; }
+    .image-side iframe { min-height: 210px !important; height: auto; aspect-ratio: 16 / 9; display: block; }
 }
