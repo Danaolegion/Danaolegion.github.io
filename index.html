@@ -20,76 +20,82 @@
             </div>
 
             <ul class="nav-links">
-                <li><a href="index.html" class="active">Home</a></li>
-                <li><a href="projects.html">Projects</a></li>
-                <li><a href="contact.html">Contact</a></li>
+                <li><a href="index.html" data-section="home-section" class="active">Home</a></li>
+                <li><a href="projects.html" data-section="projects-section">Projects</a></li>
+                <li><a href="contact.html" data-section="contact-section">Contact</a></li>
             </ul>
         </div>
     </nav>
 
-    <header>
-        <div class="content">
-            <h1>Game Programmer</h1>
-            <p>Unreal Engine 5 | C++ | Optimization | Gameplay Systems</p>
-        </div>
-    </header>
-
-    <div class="about-container">
-        
-        <div class="profile-section">
-            <div class="profile-img-container">
-                <img src="Profile.jpg" alt="Virendra Danao" class="profile-pic">
+    <section id="home-section">
+        <header>
+            <div class="content">
+                <h1>Game Programmer</h1>
+                <p>Unreal Engine 5 | C++ | Optimization | Gameplay Systems</p>
             </div>
-            <h1>Virendra Danao</h1>
-            <p class="subtitle">Gameplay Programmer | Unreal Engine 5</p>
-        </div>
+        </header>
 
-        <div class="bio-section">
-            <h2>About Me</h2>
-            <p>
-                I am a Gameplay Programmer passionate about building immersive systems in Unreal Engine and C++. Currently pursuing a B.Sc. Honors in Computer Science and Game Development, I combine strong academic foundations in DSA and Problem Solving with practical, hands-on development experience.
-            </p>
-            <p>
-                My goal is to create systems that are not only performant and scalable but also intuitive for designers to use.
-            </p>
-        </div>
-
-        <div class="bio-section skills-section">
-            <h2>Technical & Professional Skills</h2>
+        <div class="about-container">
             
-            <div class="skill-category">
-                <h3>Languages & Core</h3>
-                <div class="skill-tags">
-                    <span class="skill-tag">C++ (Strong)</span>
-                    <span class="skill-tag">C#</span>
-                    <span class="skill-tag">Java</span>
-                    <span class="skill-tag">DSA</span>
+            <div class="profile-section">
+                <div class="profile-img-container">
+                    <img src="Profile.jpg" alt="Virendra Danao" class="profile-pic">
                 </div>
+                <h1>Virendra Danao</h1>
+                <p class="subtitle">Gameplay Programmer | Unreal Engine 5</p>
             </div>
 
-            <div class="skill-category">
-                <h3>Engines & Tools</h3>
-                <div class="skill-tags">
-                    <span class="skill-tag">Unreal Engine 5</span>
-                    <span class="skill-tag">Unity</span>
-                    <span class="skill-tag">Git / GitHub</span>
-                    <span class="skill-tag">Diversion</span>
-                </div>
+            <div class="bio-section">
+                <h2>About Me</h2>
+                <p>
+                    I am a Gameplay Programmer passionate about building immersive systems in Unreal Engine and C++. Currently pursuing a B.Sc. Honors in Computer Science and Game Development, I combine strong academic foundations in DSA and Problem Solving with practical, hands-on development experience.
+                </p>
+                <p>
+                    My goal is to create systems that are not only performant and scalable but also intuitive for designers to use.
+                </p>
             </div>
 
-            <div class="skill-category">
-                <h3>Professional Skills</h3>
-                <div class="skill-tags">
-                    <span class="skill-tag">Problem Solving</span>
-                    <span class="skill-tag">Cross-Discipline Communication</span>
-                    <span class="skill-tag">Teamwork</span>
-                    <span class="skill-tag">Rapid Prototyping</span>
+            <div class="bio-section skills-section">
+                <h2>Technical & Professional Skills</h2>
+                
+                <div class="skill-category">
+                    <h3>Languages & Core</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">C++ (Strong)</span>
+                        <span class="skill-tag">C#</span>
+                        <span class="skill-tag">Java</span>
+                        <span class="skill-tag">DSA</span>
+                    </div>
                 </div>
+
+                <div class="skill-category">
+                    <h3>Engines & Tools</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Unreal Engine 5</span>
+                        <span class="skill-tag">Unity</span>
+                        <span class="skill-tag">Git / GitHub</span>
+                        <span class="skill-tag">Diversion</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Professional Skills</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Problem Solving</span>
+                        <span class="skill-tag">Cross-Discipline Communication</span>
+                        <span class="skill-tag">Teamwork</span>
+                        <span class="skill-tag">Rapid Prototyping</span>
+                    </div>
+                </div>
+
             </div>
 
         </div>
+    </section>
 
-    </div>
+    <!-- Populated automatically on mobile (<= 768px) from projects.html & contact.html -->
+    <section id="projects-section" class="mobile-only-section"></section>
+    <section id="contact-section" class="mobile-only-section"></section>
 
     <script src="script.js"></script>
 </body>
